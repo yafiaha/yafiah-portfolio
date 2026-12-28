@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yafiah Abdullah — Portfolio</title>
+<title>Yafiah Abdullah — Business Systems Analyst Portfolio</title>
+<meta name="description" content="Business systems analyst portfolio: requirements discovery, platform implementation, workflow automation, vendor management, and digital accessibility compliance for public-sector digital services.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -20,6 +21,7 @@
     --muted:#585C62;
   }
   *{box-sizing:border-box;}
+  html{scroll-padding-top:100px;}
   a:focus-visible, button:focus-visible{
     outline:2px solid var(--accent);
     outline-offset:3px;
@@ -66,10 +68,9 @@
   }
   nav.sitenav .wrap{
     display:flex;
-    gap:36px;
-    overflow-x:auto;
-    padding:18px 28px;
-    scrollbar-width:thin;
+    flex-wrap:wrap;
+    gap:2px 28px;
+    padding:12px 28px;
   }
   nav.sitenav a{
     font-size:13px;
@@ -140,7 +141,8 @@
   }
   .impact-num{
     font-family:'Source Serif 4',serif;
-    font-size:36px;
+    font-size:34px;
+    white-space:nowrap;
     color:var(--accent);
     font-weight:500;
     margin-bottom:6px;
@@ -167,6 +169,45 @@
     max-width:680px;
     margin:0;
   }
+
+  section.skills{
+    padding:48px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .skills-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:32px 40px;
+  }
+  .skills-grid h3{
+    font-size:18px;
+    font-weight:500;
+    margin:0 0 12px;
+  }
+  .about-more{margin-top:16px;}
+
+  section.statement{
+    padding:72px 0 24px;
+    border-top:1px solid var(--line);
+  }
+  .statement h2{
+    font-size:28px;
+    font-weight:500;
+    margin:0 0 16px;
+  }
+  .statement h3{
+    font-size:18px;
+    font-weight:500;
+    margin:28px 0 8px;
+  }
+  .statement p,.statement li{
+    font-size:15px;
+    color:var(--ink-soft);
+    max-width:680px;
+  }
+  .statement ul{padding-left:22px;margin:0;}
+  .statement li{margin-bottom:6px;}
+  .statement a{color:var(--accent);}
 
   section.cases{padding:80px 0;}
   .case{
@@ -217,7 +258,7 @@
 
   .pill-row{display:flex;flex-wrap:wrap;gap:6px;}
   .pill{
-    font-size:12px;
+    font-size:13px;
     padding:4px 10px;
     background:var(--paper-card);
     border:1px solid var(--line);
@@ -238,12 +279,6 @@
     color:var(--muted);
     text-align:center;
     margin-top:10px;
-  }
-  .artifact-todo{
-    font-size:13px;
-    color:var(--muted);
-    text-align:center;
-    padding:32px 0;
   }
 
   footer{
@@ -273,6 +308,9 @@
     .impact-grid{grid-template-columns:repeat(2,1fr);gap:24px;}
     .case-grid{grid-template-columns:1fr;gap:4px;}
     .case-label{padding-top:12px;}
+    .skills-grid{grid-template-columns:1fr;}
+    html{scroll-padding-top:72px;}
+    nav.sitenav .wrap{flex-wrap:nowrap;gap:28px;overflow-x:auto;padding:14px 28px;scrollbar-width:thin;}
   }
 </style>
 </head>
@@ -284,25 +322,30 @@
   <div class="wrap">
     <a href="#about">About</a>
     <a href="#impact">Impact</a>
+    <a href="#skills">Skills</a>
     <a href="#case-01">Accessibility program</a>
     <a href="#case-02">CivicPlus redesign</a>
     <a href="#case-03">Forms &amp; documents</a>
     <a href="#case-04">AFSCME site</a>
     <a href="#case-05">AI assistant</a>
+    <a href="#case-06">Leave automation</a>
+    <a href="#accessibility-statement">Accessibility statement</a>
   </div>
 </nav>
 
-<main id="main">
+<main id="main" tabindex="-1">
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">Yafiah Abdullah</div>
-    <h1>I build and manage digital systems that make government services easier to access.</h1>
-    <p class="lede">I'm a Web Administrator specializing in digital accessibility, civic technology, and public-sector digital services. My work spans WCAG/ADA compliance, CMS governance, enterprise platform implementation, and frontend development.</p>
+    <div class="eyebrow">Yafiah Abdullah · Business Systems Analyst</div>
+    <h1>I turn stakeholder requirements into working digital systems and measurable results.</h1>
+    <p class="lede">I'm a Web Administrator at New Castle County, Delaware, working as the business analyst for its public digital platforms. I gather requirements across 10+ business units, configure and automate the systems that serve them, manage vendors through implementation, and report results with KPI dashboards. I also lead the county's digital accessibility program under WCAG 2.1 AA and ADA Title II.</p>
     <div class="tags">
-      <span class="tag">Web Administration</span>
-      <span class="tag">Digital Accessibility</span>
-      <span class="tag">Civic Technology</span>
-      <span class="tag">Frontend Development</span>
+      <span class="tag">Requirements &amp; process analysis</span>
+      <span class="tag">Platform implementation</span>
+      <span class="tag">Workflow automation</span>
+      <span class="tag">Vendor management</span>
+      <span class="tag">Digital accessibility</span>
+      <span class="tag">Certified ScrumMaster</span>
     </div>
     <svg class="tab-order" viewBox="0 0 420 50" aria-hidden="true">
       <path d="M35 25 L145 25 L145 25 L255 25 L255 25 L365 25" fill="none" stroke="#0F6E56" stroke-width="1" stroke-dasharray="4 5" opacity="0.4"/>
@@ -320,28 +363,87 @@
     <div class="impact-grid">
       <div>
         <div class="impact-num">10+</div>
-        <div class="impact-label">County departments supported through digital accessibility and web operations</div>
+        <div class="impact-label">Business units supported through requirements discovery, platform configuration, and accessibility work</div>
       </div>
       <div>
-        <div class="impact-num">20K+</div>
-        <div class="impact-label">Documents within the county's accessible document delivery environment</div>
+        <div class="impact-num">96%+</div>
+        <div class="impact-label">Measured WCAG 2.1 AA compliance across county websites, up from 64%</div>
       </div>
       <div>
-        <div class="impact-num">5</div>
-        <div class="impact-label">Civic technology platforms included in resident-assistant architecture</div>
+        <div class="impact-num">&lt;20K</div>
+        <div class="impact-label">Tracked accessibility issues remaining, down from 446K</div>
       </div>
       <div>
-        <div class="impact-num">[X]</div>
-        <div class="impact-label">County Acrobat users supported by the accessibility training initiative</div>
+        <div class="impact-num">100+</div>
+        <div class="impact-label">County employees trained in accessibility practices, including Acrobat PDF users</div>
       </div>
     </div>
+    <p class="note">Accessibility score and issue counts come from the county's Monsido scans, as of December 2026.</p>
   </div>
 </section>
 
 <section class="about" id="about" aria-labelledby="about-heading">
   <div class="wrap">
     <h2 id="about-heading" class="sr-only">About</h2>
-    <p class="about-text">I work at the intersection of public service, accessibility, and technology. I focus on turning complex digital systems into services residents can actually use — whether that means improving a CMS, diagnosing inaccessible vendor markup, building a new frontend, or coordinating implementation across departments and vendors.</p>
+    <p class="about-text">I work at the intersection of business analysis, public service, and technology. I turn departmental needs into configured systems and workflows, manage vendors from implementation through defect escalation, and track results with KPI reports and dashboards. I have a B.S. in Computer Science and am a Certified ScrumMaster.</p>
+    <p class="about-text about-more">Accessibility is the compliance side of that work: I lead the county's WCAG 2.1 AA and ADA Title II program, from audits and remediation to training and CMS governance.</p>
+  </div>
+</section>
+
+<section class="skills" id="skills" aria-labelledby="skills-heading">
+  <div class="wrap">
+    <h2 id="skills-heading" class="sr-only">Skills</h2>
+    <div class="skills-grid">
+      <div>
+        <h3>Business analysis</h3>
+        <div class="pill-row">
+          <span class="pill">Requirements gathering</span>
+          <span class="pill">Stakeholder management</span>
+          <span class="pill">Workflow design</span>
+          <span class="pill">User-acceptance testing</span>
+          <span class="pill">Vendor management</span>
+          <span class="pill">Defect tracking</span>
+          <span class="pill">KPI reporting</span>
+          <span class="pill">Agile / Scrum</span>
+        </div>
+      </div>
+      <div>
+        <h3>Platforms &amp; automation</h3>
+        <div class="pill-row">
+          <span class="pill">CivicPlus</span>
+          <span class="pill">SimpliGov</span>
+          <span class="pill">CivicRec</span>
+          <span class="pill">SharePoint</span>
+          <span class="pill">Power Automate</span>
+          <span class="pill">Google Analytics</span>
+          <span class="pill">Monsido</span>
+        </div>
+      </div>
+      <div>
+        <h3>Accessibility &amp; compliance</h3>
+        <div class="pill-row">
+          <span class="pill">WCAG 2.1 AA</span>
+          <span class="pill">WCAG 2.2</span>
+          <span class="pill">ADA Title II</span>
+          <span class="pill">Adobe Acrobat Pro</span>
+          <span class="pill">WAVE</span>
+          <span class="pill">Accessibility Insights</span>
+          <span class="pill">ARIA</span>
+          <span class="pill">PDF remediation</span>
+        </div>
+      </div>
+      <div>
+        <h3>Development</h3>
+        <div class="pill-row">
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">React</span>
+          <span class="pill">REST APIs</span>
+          <span class="pill">Git</span>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -378,11 +480,21 @@
         </div>
 
         <div class="case-label">Impact</div>
-        <p class="case-body tight">Built a remediation process supporting 10+ departments and established accessibility training for county Acrobat users, extending accessibility work beyond webpages into PDFs, forms, and document repositories.</p>
+        <p class="case-body tight">Raised measured WCAG 2.1 AA compliance from 64% to 96%+ and cut tracked issues from 446K to under 20K, supporting 10+ departments. Trained 100+ employees and extended the work beyond webpages into PDFs, forms, and document repositories.</p>
       </div>
 
       <div class="artifact-slot">
-        <div class="artifact-todo">Add a screenshot of an audit report or remediation-tracking view here</div>
+        <svg viewBox="0 0 680 150" role="img" aria-labelledby="chart1-title chart1-desc">
+          <title id="chart1-title">WCAG 2.1 AA compliance score</title>
+          <desc id="chart1-desc">Bar chart. Before the program the score was 64 percent. In December 2026 it was 96 percent or higher.</desc>
+          <text x="20" y="38" font-family="Inter" font-size="14" fill="#1B2A38">Before the program</text>
+          <rect x="190" y="20" width="307" height="30" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/>
+          <text x="507" y="40" font-family="Inter" font-size="14" font-weight="600" fill="#4A1B0C">64%</text>
+          <text x="20" y="98" font-family="Inter" font-size="14" fill="#1B2A38">December 2026</text>
+          <rect x="190" y="80" width="461" height="30" rx="6" fill="#E1F0EB" stroke="#0F6E56" stroke-width="1"/>
+          <text x="204" y="100" font-family="Inter" font-size="14" font-weight="600" fill="#085041">96%+</text>
+        </svg>
+        <div class="artifact-caption">County website WCAG 2.1 AA compliance score from Monsido scans. Tracked issues fell from 446K to under 20K over the same period.</div>
       </div>
     </div>
 
@@ -413,11 +525,7 @@
         </div>
 
         <div class="case-label">Impact</div>
-        <p class="case-body tight">Successfully launched a redesigned resident-facing website while establishing stronger content governance, accessibility controls, and post-launch QA processes.</p>
-      </div>
-
-      <div class="artifact-slot">
-        <div class="artifact-todo">Add: before → redesigned homepage → mobile view → one internal service page, with 2–3 annotated decisions</div>
+        <p class="case-body tight">Launched a redesigned resident-facing website supporting 10+ business units while establishing stronger content governance, accessibility controls, and post-launch QA processes.</p>
       </div>
     </div>
 
@@ -434,7 +542,7 @@
         <p class="case-body">I developed a testing and escalation workflow for identifying accessibility defects — distinguishing content-level issues from vendor-generated platform issues, documenting failures, testing proposed fixes, and coordinating remediation with software vendors.</p>
 
         <div class="case-label">My role</div>
-        <p class="case-body">I conduct technical accessibility testing, reproduce issues across multiple testing tools, document affected components, evaluate available workarounds, and work directly with vendors when remediation requires changes to platform-generated code.</p>
+        <p class="case-body">I conduct technical accessibility testing, reproduce issues across multiple testing tools, document affected components, evaluate available workarounds, and work directly with vendors when remediation requires changes to platform-generated code. I also design and build approval workflows and digital forms from stakeholder requirements in SimpliGov, replacing paper processes, including a combined review and approval application, a registration workflow with district-based routing and automated notifications, and an EMS investigation report.</p>
 
         <div class="case-label">Approach</div>
         <div class="case-body tight">
@@ -505,25 +613,22 @@
         <p class="case-body tight">Established a maintainable digital platform and modern deployment workflow that lets the organization communicate directly with members and prospective members.</p>
       </div>
 
-      <div class="artifact-slot">
-        <div class="artifact-todo">Add: desktop + mobile screenshots, plus a simple GitHub → Cloudflare Pages deployment diagram</div>
-      </div>
     </div>
 
     <div class="case" id="case-05">
       <div class="case-num">05</div>
       <h2 class="case-title">AI resident service assistant</h2>
-      <span class="status progress">In development — what I'm building now</span>
+      <span class="status live">Live</span>
 
       <div class="case-grid">
         <div class="case-label">Challenge</div>
         <p class="case-body">Residents frequently contact the county for routine information that already exists across several disconnected civic platforms — recreation, service requests, legislation, meetings, and general county services.</p>
 
         <div class="case-label">What I did</div>
-        <p class="case-body">I am leading the architecture and implementation planning for an AI-powered resident assistant designed to surface information across the county's civic technology ecosystem through a single conversational interface.</p>
+        <p class="case-body">I contributed to the architecture and implementation of a live AI assistant that surfaces information across the county's civic technology ecosystem through a single conversational interface.</p>
 
         <div class="case-label">My role</div>
-        <p class="case-body">I am defining platform requirements, information sources, integration architecture, content behavior, and the resident experience across CivicPlus, CivicRec, SeeClickFix, Municode, and CivicClerk.</p>
+        <p class="case-body">I helped define platform requirements, information sources, and the resident experience across CivicPlus, CivicRec, SeeClickFix, Municode, and CivicClerk. I test the assistant's answers against source content, resolve content gaps with business units, and escalate retrieval issues to the vendor.</p>
 
         <div class="case-label">Approach</div>
         <div class="case-body tight">
@@ -537,7 +642,7 @@
           </div>
         </div>
 
-        <div class="case-label">Target impact</div>
+        <div class="case-label">Goal</div>
         <p class="case-body tight">Reduce routine call-center inquiries by allowing residents to self-serve common questions and navigate county services through one interface.</p>
       </div>
 
@@ -562,6 +667,82 @@
       </div>
     </div>
 
+    <div class="case" id="case-06">
+      <div class="case-num">06</div>
+      <h2 class="case-title">Leave-request workflow automation</h2>
+      <span class="status live">Live in IS</span>
+
+      <div class="case-grid">
+        <div class="case-label">Challenge</div>
+        <p class="case-body">Approved leave in the Information Systems department had to be added to a shared SharePoint out-of-office calendar by hand. The process was manual, easy to miss, and had to handle withdrawals, multi-day requests, and duplicate entries.</p>
+
+        <div class="case-label">What I did</div>
+        <p class="case-body">I built a Power Automate flow triggered by the SimpliGov approval email. It reads the requester and dates, checks for duplicates, converts time zones, and creates the calendar entry automatically. Withdrawn requests remove the entry, and multi-day leave posts on weekdays only.</p>
+
+        <div class="case-label">My role</div>
+        <p class="case-body">I gathered requirements from the department and the timekeeper, designed the flow and the privacy rule that calendar entries show only the requester's name and “Out,” tested it, got approval to move it into the production leave request, and monitor it. I also requested an Entra app registration so SimpliGov can post to SharePoint directly in a later version.</p>
+
+        <div class="case-label">Approach</div>
+        <div class="case-body tight">
+          <div class="pill-row">
+            <span class="pill">Power Automate</span>
+            <span class="pill">SimpliGov</span>
+            <span class="pill">SharePoint</span>
+            <span class="pill">Requirements gathering</span>
+            <span class="pill">Duplicate handling</span>
+            <span class="pill">UAT &amp; monitoring</span>
+          </div>
+        </div>
+
+        <div class="case-label">Impact</div>
+        <p class="case-body tight">Approved leave now reaches the department calendar without manual entry. The same approach is planned for the HR leave form.</p>
+      </div>
+
+      <div class="artifact-slot">
+        <svg viewBox="0 0 680 190" role="img" aria-labelledby="flow6-title flow6-desc">
+          <title id="flow6-title">Leave-request automation flow</title>
+          <desc id="flow6-desc">An approved leave request in SimpliGov sends an approval email. A Power Automate flow reads the name and dates, checks for duplicates, and converts the time zone. It then creates an entry on the SharePoint calendar showing only the name and Out. A withdrawn request removes the entry.</desc>
+          <defs><marker id="arrow6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6B6F76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+          <g><rect x="20" y="30" width="180" height="64" rx="8" fill="#FAFAF7" stroke="#E1DFD6" stroke-width="1"/><text x="110" y="52" text-anchor="middle" dominant-baseline="central" font-family="Inter" font-size="14" fill="#1B2A38">SimpliGov</text><text x="110" y="72" text-anchor="middle" dominant-baseline="central" font-family="Inter" font-size="12" fill="#6B6F76">Approved leave email</text></g>
+          <line x1="200" y1="62" x2="250" y2="62" stroke="#6B6F76" stroke-width="1" marker-end="url(#arrow6)"/>
+          <g><rect x="250" y="30" width="190" height="64" rx="8" fill="#E1F0EB" stroke="#0F6E56" stroke-width="1"/><text x="345" y="52" text-anchor="middle" dominant-baseline="central" font-family="Inter" font-size="14" fill="#085041">Power Automate flow</text><text x="345" y="72" text-anchor="middle" dominant-baseline="central" font-family="Inter" font-size="12" fill="#0F6E56">Parse · dedupe · time zone</text></g>
+          <line x1="440" y1="62" x2="490" y2="62" stroke="#6B6F76" stroke-width="1" marker-end="url(#arrow6)"/>
+          <g><rect x="490" y="30" width="170" height="64" rx="8" fill="#FAFAF7" stroke="#E1DFD6" stroke-width="1"/><text x="575" y="52" text-anchor="middle" dominant-baseline="central" font-family="Inter" font-size="14" fill="#1B2A38">SharePoint calendar</text><text x="575" y="72" text-anchor="middle" dominant-baseline="central" font-family="Inter" font-size="12" fill="#6B6F76">Name + “Out” only</text></g>
+          <path d="M345 94L345 140L575 140L575 98" fill="none" stroke="#993C1D" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrow6)"/>
+          <g><rect x="380" y="128" width="180" height="24" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="1"/><text x="470" y="140" text-anchor="middle" dominant-baseline="central" font-family="Inter" font-size="12" fill="#4A1B0C">Withdrawal removes entry</text></g>
+        </svg>
+        <div class="artifact-caption">Approved leave posts to the calendar automatically; withdrawn requests remove the entry</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="statement" id="accessibility-statement" aria-labelledby="statement-heading">
+  <div class="wrap">
+    <h2 id="statement-heading">Accessibility statement</h2>
+    <p>I aim for this site to meet WCAG 2.1 Level AA. Last reviewed December 28, 2026, by inspecting the code and checking text color contrast.</p>
+
+    <h3>What this site includes</h3>
+    <ul>
+      <li>A skip link and a sticky section menu that works with the keyboard.</li>
+      <li>A visible focus indicator on links.</li>
+      <li>Headings and landmarks that follow the page structure.</li>
+      <li>Text alternatives for the diagrams and charts, plus captions that state the same information in words.</li>
+      <li>Text colors checked for at least a 4.5:1 contrast ratio against their backgrounds.</li>
+      <li>A layout that reflows on small screens and does not rely on color alone.</li>
+    </ul>
+
+    <h3>Known limitations</h3>
+    <ul>
+      <li>This site has not been independently audited, and I have not yet tested every page with every screen reader.</li>
+      <li>Pages and demos hosted on other services, such as embedded project demos, are outside this site's control and may not fully conform.</li>
+      <li>Web fonts load from Google Fonts. If they do not load, the page falls back to your system fonts.</li>
+    </ul>
+
+    <h3>Feedback</h3>
+    <p>If you run into a barrier on this site or need information in another format, email <a href="mailto:abdullahyafiah@gmail.com">abdullahyafiah@gmail.com</a> with the page and the problem. I read every message and will fix the issue or send the information in an accessible format.</p>
   </div>
 </section>
 
@@ -572,8 +753,8 @@
     <div class="footer-links">
       <a href="tel:+13026901532">(302) 690-1532</a>
       <a href="mailto:abdullahyafiah@gmail.com">abdullahyafiah@gmail.com</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">GitHub</a>
+      <a href="https://linkedin.com/in/yafiahabdul">LinkedIn</a>
+      <a href="https://github.com/yafiaha">GitHub</a>
     </div>
     <div style="margin-top:12px;">Wilmington, DE</div>
   </div>
